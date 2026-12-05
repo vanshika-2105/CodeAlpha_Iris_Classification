@@ -1,8 +1,9 @@
-@"
 pandas
 numpy
 matplotlib
 seaborn
 scikit-learn
 streamlit
-"@ | Set-Content requirements.txt
+joblib
+notebook
+ipykernel
